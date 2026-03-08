@@ -1,0 +1,17 @@
+{
+	"name": "portfolio-v3",
+	"version": "0.1.0",
+	"scripts": {
+		"add-chrome": "npx puppeteer browsers install chrome",
+		"scrape": "tsx scripts/scrape.ts"
+	},
+	"dependencies": {
+		"p-limit": "^7.3.0",
+		"puppeteer": "^24.38.0",
+		"puppeteer-extra": "^3.3.6",
+		"puppeteer-extra-plugin-stealth": "^2.11.2"
+	},
+	"devDependencies": {
+		"tsx": "^4.21.0"
+	}
+}
